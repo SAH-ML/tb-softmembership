@@ -1,0 +1,70 @@
+{
+ "leave_one_cohort_out_stage_recovery": {
+  "GSE107991": {
+   "n": 54,
+   "n_stages": 3,
+   "frozen_spearman": 0.6890597163558692,
+   "stages_present": [
+    0,
+    1,
+    3
+   ]
+  },
+  "GSE107994": {
+   "n": 175,
+   "n_stages": 4,
+   "frozen_spearman": 0.6387554044502296,
+   "stages_present": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "GSE19491": {
+   "n": 159,
+   "n_stages": 3,
+   "frozen_spearman": 0.7494089167868057,
+   "stages_present": [
+    0,
+    1,
+    3
+   ]
+  },
+  "GSE37250": {
+   "n": 180,
+   "n_stages": 2,
+   "frozen_spearman": 0.7739744360500609,
+   "stages_present": [
+    1,
+    3
+   ]
+  },
+  "GSE79362": {
+   "n": 98,
+   "n_stages": 2,
+   "frozen_spearman": 0.043075291854153534,
+   "stages_present": [
+    2,
+    3
+   ]
+  }
+ },
+ "paediatric_active_vs_latent_triage": {
+  "note": "cross-population hold-out (GSE39939/40); active-vs-LATENT discrimination = TRIAGE, NOT progression prediction - must be framed as such",
+  "results": {
+   "GSE39939": {
+    "n": 93,
+    "n_active": 79,
+    "n_LTBI": 14,
+    "active_vs_LTBI_auroc": 0.8969258589511755
+   },
+   "GSE39940": {
+    "n": 165,
+    "n_active": 111,
+    "n_LTBI": 54,
+    "active_vs_LTBI_auroc": 0.8943943943943944
+   }
+  }
+ }
+}

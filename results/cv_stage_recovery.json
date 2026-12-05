@@ -1,0 +1,7 @@
+{
+ "ungrouped_mean": 0.5919362592655392,
+ "ungrouped_sd": 0.04419308857369831,
+ "grouped_mean": 0.5894202907193646,
+ "grouped_sd": 0.055826925525789446,
+ "n_folds_each": 50
+}

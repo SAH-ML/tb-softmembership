@@ -1,0 +1,33 @@
+{
+ "cohort": "GSE6269",
+ "role": "discrete negative control (GPL96, 5 pathogen classes, n=91)",
+ "classes": {
+  "E. coli": 29,
+  "S. aureus, MRSA": 19,
+  "Influenza A": 18,
+  "S. pneumoniae": 13,
+  "S. aureus, MSSA": 12
+ },
+ "class_structure_exists": {
+  "multiclass_macro_ovr_auroc": 0.835,
+  "bacterial_vs_viral_auroc": 0.976
+ },
+ "status": "INCONCLUSIVE - needs a proper design (two metrics tried, both invalid)",
+ "attempt1_ordinal_recovery_random_orderings": {
+  "mean": 0.514,
+  "sd": 0.134,
+  "max": 0.678,
+  "why_invalid": "confounded by class separability: a 1-D score rank-correlates with almost any ordering when classes are highly separable, so it cannot distinguish ordered from unordered structure"
+ },
+ "attempt2_axis_vs_full_classifier": {
+  "gse6269_ratio": 0.649,
+  "tb_ratio": 0.47,
+  "why_invalid": "one-vs-rest macro-AUROC from a 1-D ordinal score structurally penalises ordered MIDDLE classes (they sit mid-axis and are not one-vs-rest separable), so the ordered TB axis scores LOWER than the unordered pathogens - opposite of intended"
+ },
+ "proposed_valid_designs": [
+  "A) privileged-ordering test: compare the TB biological-order recovery against the full distribution of recoveries over all orderings of TB's own classes; repeat for GSE6269. Ordered structure = the true order is a clear outlier at the top; unordered = no ordering stands out.",
+  "B) between-class dimensionality: PCA->regularised LDA, report lambda1/sum(lambda) (share of between-class scatter on the first discriminant). Ordered classes are near-collinear (ratio high); unordered multi-class need several dimensions (ratio low).",
+  "C) mirror the glioma prognostic control properly: use a discrete-class cohort that also carries an outcome, and show the continuous soft score adds little beyond hard class labels for that outcome (GSE6269 has no endpoint, which is the core limitation here)."
+ ],
+ "note": "The class structure is real and strongly separable; what is unresolved is a clean metric showing the ORDERED-axis framing is the wrong model for these categorical classes. Recommend design A or B next, or swap in an endpoint-bearing discrete cohort for C."
+}

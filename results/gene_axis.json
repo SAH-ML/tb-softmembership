@@ -1,0 +1,120 @@
+{
+ "n_axis_genes": 150,
+ "n_positive": 132,
+ "n_negative": 18,
+ "n_interferon_immune": 19,
+ "n_overlap_known_signatures": 7,
+ "overlap_genes": [
+  "ANKRD22",
+  "BATF2",
+  "FCGR1A",
+  "GBP5",
+  "SCARF1",
+  "SERPING1",
+  "TRAFD1"
+ ],
+ "top_up": [
+  {
+   "gene": "BATF2",
+   "signed_rho": 0.633435747487489
+  },
+  {
+   "gene": "SERPING1",
+   "signed_rho": 0.5847531194493352
+  },
+  {
+   "gene": "ATF3",
+   "signed_rho": 0.5491403940090457
+  },
+  {
+   "gene": "ETV7",
+   "signed_rho": 0.5438656860996322
+  },
+  {
+   "gene": "CD274",
+   "signed_rho": 0.5341005226619177
+  },
+  {
+   "gene": "KCNJ15",
+   "signed_rho": 0.5062247792924696
+  },
+  {
+   "gene": "FAM20A",
+   "signed_rho": 0.5039175945743207
+  },
+  {
+   "gene": "GBP5",
+   "signed_rho": 0.5007263154975513
+  },
+  {
+   "gene": "P2RY14",
+   "signed_rho": 0.4960877854717703
+  },
+  {
+   "gene": "C1QC",
+   "signed_rho": 0.494671858678687
+  },
+  {
+   "gene": "IL27",
+   "signed_rho": 0.4943965951575572
+  },
+  {
+   "gene": "KREMEN1",
+   "signed_rho": 0.49168787109723744
+  },
+  {
+   "gene": "C1QB",
+   "signed_rho": 0.48748717366032773
+  },
+  {
+   "gene": "TIFA",
+   "signed_rho": 0.482870616239902
+  },
+  {
+   "gene": "GBP6",
+   "signed_rho": 0.4638384599893495
+  }
+ ],
+ "top_down": [
+  {
+   "gene": "DNASE1L3",
+   "signed_rho": -0.400216873857982
+  },
+  {
+   "gene": "IFT172",
+   "signed_rho": -0.397876415220147
+  },
+  {
+   "gene": "CLMB",
+   "signed_rho": -0.3915097603316497
+  },
+  {
+   "gene": "AZIN2",
+   "signed_rho": -0.3836980700387339
+  },
+  {
+   "gene": "NPR2",
+   "signed_rho": -0.3835744118028428
+  },
+  {
+   "gene": "COL9A2",
+   "signed_rho": -0.37515854865505616
+  },
+  {
+   "gene": "ATG9B",
+   "signed_rho": -0.3701199118342228
+  },
+  {
+   "gene": "TNFRSF13C",
+   "signed_rho": -0.36656214514193386
+  },
+  {
+   "gene": "CRIP2",
+   "signed_rho": -0.3589054349056844
+  },
+  {
+   "gene": "KCNG1",
+   "signed_rho": -0.35189700822449677
+  }
+ ]
+}

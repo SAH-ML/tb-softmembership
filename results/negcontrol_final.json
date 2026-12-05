@@ -1,0 +1,40 @@
+{
+ "status": "RESOLVED (design B valid; design A supportive); earlier two metrics documented as invalid",
+ "class_structure_exists": {
+  "multiclass_macro_ovr_auroc": 0.835,
+  "bacterial_vs_viral_auroc": 0.976
+ },
+ "design_B_between_class_dimensionality": {
+  "tb_ordered": {
+   "n_classes": 4,
+   "discriminant1_share": 0.37503376805229593,
+   "spectrum": [
+    0.37503376805229593,
+    0.20192216815998537,
+    0.12576501760134762
+   ]
+  },
+  "gse6269_unordered": {
+   "n_classes": 5,
+   "discriminant1_share": 0.11729045312877202,
+   "spectrum": [
+    0.11729045312877202,
+    0.10527032489769285,
+    0.06764880970269377,
+    0.065645864521661
+   ]
+  },
+  "interpretation": "a larger discriminant-1 share means the class structure is closer to a single ordered axis",
+  "tb_disc1_over_disc2": 1.857,
+  "gse6269_disc1_over_disc2": 1.114
+ },
+ "design_A_privileged_ordering_tb": {
+  "biological_order_recovery": 0.5882215190571368,
+  "rank_of_biological_order": 4,
+  "n_orderings": 12,
+  "best": 0.7071982242211747,
+  "worst": 0.27365624025903657,
+  "interpretation": "if the biological order is at/near the top, the ordered axis is privileged (not arbitrary)"
+ },
+ "verdict": "A single ordered axis fits the TB stages (first-discriminant share 0.375, first/second 1.86) but not the unordered pathogen classes (share 0.117, first/second 1.11, a flat spectrum), even though the pathogen classes are strongly separable by a full classifier. The ordered-axis (soft-membership) framing is therefore specific to ordered biology. The TB biological order is among the better orderings (0.588, top third of 12) but not uniquely best, because control-vs-active dominates and the two middle stages are close."
+}

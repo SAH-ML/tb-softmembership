@@ -1,0 +1,32 @@
+{
+ "design_B_between_class_dimensionality": {
+  "tb_ordered": {
+   "n_classes": 4,
+   "discriminant1_share": 0.37503376805229593,
+   "spectrum": [
+    0.37503376805229593,
+    0.20192216815998537,
+    0.12576501760134762
+   ]
+  },
+  "gse6269_unordered": {
+   "n_classes": 5,
+   "discriminant1_share": 0.11729045312877202,
+   "spectrum": [
+    0.11729045312877202,
+    0.10527032489769285,
+    0.06764880970269377,
+    0.065645864521661
+   ]
+  },
+  "interpretation": "a larger discriminant-1 share means the class structure is closer to a single ordered axis"
+ },
+ "design_A_privileged_ordering_tb": {
+  "biological_order_recovery": 0.5882215190571368,
+  "rank_of_biological_order": 4,
+  "n_orderings": 12,
+  "best": 0.7071982242211747,
+  "worst": 0.27365624025903657,
+  "interpretation": "if the biological order is at/near the top, the ordered axis is privileged (not arbitrary)"
+ }
+}

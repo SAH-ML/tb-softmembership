@@ -1,0 +1,75 @@
+{
+ "rho_score_neutro_discovery": 0.6823867392194402,
+ "n_axis_genes": 150,
+ "n_axis_genes_neutro_tracking": 123,
+ "n_axis_genes_are_mcp_markers": 2,
+ "incremental": {
+  "90": {
+   "cells_only": 0.6269419862340216,
+   "score_only": 0.8564405113077679,
+   "both": 0.8378564405113078,
+   "incremental_gain_both_minus_cells": 0.21091445427728617,
+   "gain_ci95": [
+    0.10816115494182524,
+    0.32935908249119167
+   ],
+   "gain_p_le_0": 0.0004997501249375312,
+   "residual_score_auc": 0.828416912487709,
+   "n_pos": 18,
+   "n_neg": 565
+  },
+  "180": {
+   "cells_only": 0.6273249495419967,
+   "score_only": 0.7104797391709361,
+   "both": 0.7031516845210372,
+   "incremental_gain_both_minus_cells": 0.07582673497904047,
+   "gain_ci95": [
+    0.0011838462367879147,
+    0.15688251776609372
+   ],
+   "gain_p_le_0": 0.022488755622188907,
+   "residual_score_auc": 0.6581897220928428,
+   "n_pos": 57,
+   "n_neg": 565
+  },
+  "360": {
+   "cells_only": 0.6198230088495575,
+   "score_only": 0.7333839022334598,
+   "both": 0.72598398651496,
+   "incremental_gain_both_minus_cells": 0.10616097766540245,
+   "gain_ci95": [
+    0.04171700333272674,
+    0.16668149103874916
+   ],
+   "gain_p_le_0": 0.0009995002498750624,
+   "residual_score_auc": 0.673645174884113,
+   "n_pos": 105,
+   "n_neg": 565
+  },
+  "full": {
+   "cells_only": 0.642975042259123,
+   "score_only": 0.6738490603559708,
+   "both": 0.6713632295913294,
+   "incremental_gain_both_minus_cells": 0.028388187332206383,
+   "gain_ci95": [
+    -0.02086308309332745,
+    0.07237353877798003
+   ],
+   "gain_p_le_0": 0.12643678160919541,
+   "residual_score_auc": 0.6125087004076764,
+   "n_pos": 178,
+   "n_neg": 565
+  }
+ },
+ "stage_recovery_insample_raw": 0.6058313125297008,
+ "stage_recovery_insample_neutro_adjusted": 0.5803352437569484,
+ "abis_coarse_celltypes": [
+  "T cells",
+  "B lineage",
+  "NK cells",
+  "Monocytic lineage",
+  "Neutrophils",
+  "DCs",
+  "Basophils"
+ ]
+}

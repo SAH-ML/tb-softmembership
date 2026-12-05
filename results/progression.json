@@ -1,0 +1,49 @@
+{
+ "auc_90d": {
+  "auc": 0.8564405113077679,
+  "ci95": [
+   0.7194354547709794,
+   0.9665465455994489
+  ],
+  "n_pos": 18,
+  "n_neg": 565
+ },
+ "auc_180d": {
+  "auc": 0.7104797391709361,
+  "ci95": [
+   0.623249686949869,
+   0.7914060799753537
+  ],
+  "n_pos": 57,
+  "n_neg": 565
+ },
+ "auc_360d": {
+  "auc": 0.7333839022334598,
+  "ci95": [
+   0.6677131194828719,
+   0.7944018094682495
+  ],
+  "n_pos": 105,
+  "n_neg": 565
+ },
+ "auc_full_followup": {
+  "auc": 0.6738490603559708,
+  "ci95": [
+   0.6117373313932448,
+   0.7302091961238998
+  ],
+  "n_pos": 178,
+  "n_neg": 565
+ },
+ "cox_progression_vs_contact": "RESOLVED via reconstructed censoring (option 2) -> see results/progression_cox.json. GC6-74 contacts given data-derived censoring (24 - time.from.exposure.months); headline HR per SD score = 1.71 (95% CI 1.31-2.24), concordance 0.638. Full detail and sensitivities in progression_cox.json.",
+ "cox_progressors_only": {
+  "n": 164,
+  "HR_per_SD_score": 1.1911573695335593,
+  "HR_ci95": [
+   0.996942971789939,
+   1.4232066619083092
+  ],
+  "concordance": 0.5737213945630472,
+  "note": "among progressors only; HR>1 = higher staging score -> shorter time to TB"
+ }
+}

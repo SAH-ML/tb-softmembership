@@ -1,0 +1,82 @@
+{
+ "gc674_score_only": {
+  "label": "GC6-74, score only (subject-clustered)",
+  "n": 412,
+  "n_events": 98,
+  "concordance": 0.637796747460901,
+  "HR_per_SD_score": 1.7138968729914033,
+  "HR_ci95": [
+   1.310005437479674,
+   2.24231320512766
+  ],
+  "p": 8.517311985240462e-05
+ },
+ "gc674_baseline_age_sex": {
+  "label": "GC6-74, age+sex baseline",
+  "n": 412,
+  "n_events": 98,
+  "concordance": 0.4857156209109602
+ },
+ "gc674_baseline_plus_score": {
+  "label": "GC6-74, age+sex+score",
+  "n": 412,
+  "n_events": 98,
+  "concordance": 0.6433422643155337,
+  "HR_per_SD_score": 1.7804076354728489,
+  "HR_ci95": [
+   1.3403431344757955,
+   2.3649551125501462
+  ],
+  "p": 6.830340351420534e-05
+ },
+ "gc674_horizon_sweep": {
+  "18mo": {
+   "label": "horizon 18 mo",
+   "n": 364,
+   "n_events": 98,
+   "concordance": 0.6295944714459295,
+   "HR_per_SD_score": 1.4872783814387365,
+   "HR_ci95": [
+    1.1428701137007882,
+    1.9354753942530212
+   ],
+   "p": 0.003140516047747921
+  },
+  "24mo": {
+   "label": "horizon 24 mo",
+   "n": 412,
+   "n_events": 98,
+   "concordance": 0.637796747460901,
+   "HR_per_SD_score": 1.7138968729914033,
+   "HR_ci95": [
+    1.310005437479674,
+    2.24231320512766
+   ],
+   "p": 8.517311985240462e-05
+  },
+  "30mo": {
+   "label": "horizon 30 mo",
+   "n": 412,
+   "n_events": 98,
+   "concordance": 0.6420589633856396,
+   "HR_per_SD_score": 1.7423250914000006,
+   "HR_ci95": [
+    1.329520825330899,
+    2.2833013716550683
+   ],
+   "p": 5.71146566549732e-05
+  }
+ },
+ "pooled_gc674_acs_score_only": {
+  "label": "Pooled GC6-74+ACS, score only (ACS contacts censored at 24 mo, assumption)",
+  "n": 723,
+  "n_events": 164,
+  "concordance": 0.6739784857856181,
+  "HR_per_SD_score": 2.0494697989511264,
+  "HR_ci95": [
+   1.581168531211366,
+   2.656469803123904
+  ],
+  "p": 5.909585641404405e-08
+ }
+}

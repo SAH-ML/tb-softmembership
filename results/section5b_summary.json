@@ -1,0 +1,322 @@
+{
+ "treatment_gse89403": {
+  "cohort": "GSE89403",
+  "role": "treatment monotonicity",
+  "n_axis_genes_present": 142,
+  "n_tb_samples": 746,
+  "spearman_score_vs_time": -0.50592498288525,
+  "mean_score_by_time": {
+   "DX": 1.9401316725230684,
+   "day_7": 1.595302110821127,
+   "week_4": 1.5907131107570525,
+   "week_24": 1.262195825422041
+  },
+  "paired_DX_to_wk24_drop_mean": 0.6552599384925327,
+  "paired_n": 87,
+  "wilcoxon_p": 1.329614434794206e-14
+ },
+ "covid_gse157103": {
+  "cohort": "GSE157103",
+  "role": "cross-domain COVID severity",
+  "n_axis_genes_present": 147,
+  "n_samples": 126,
+  "mapping": "title-number->column, RPS4Y1 sex-validated",
+  "severity_encoding": "0 non-COVID,1 COVID non-ICU,2 COVID ICU no-vent,3 COVID ICU+vent",
+  "spearman_score_vs_severity": 0.19001391435056214,
+  "spearman_score_vs_sofa": 0.053483185591713625,
+  "spearman_score_vs_apacheii": 0.04173092790368643,
+  "mean_score_by_severity": {
+   "0": 1.3514035517755723,
+   "1": 1.7009634022550946,
+   "2": 1.552435472548308,
+   "3": 1.6254470943262453
+  }
+ },
+ "influenza_gse68310": {
+  "cohort": "GSE68310",
+  "role": "cross-domain influenza/respiratory time course",
+  "n_axis_genes_present": 135,
+  "n_samples": 880,
+  "mean_score_by_timepoint": {
+   "Baseline": 1.3146096524692459,
+   "Day0": 1.8071628148130834,
+   "Day2": 1.6419585932737921,
+   "Day4": 1.416366668982362,
+   "Day6": 1.3121227106527338,
+   "Day21": 1.3286001725751502,
+   "Spring": 1.29260991530498
+  },
+  "paired": {
+   "Baseline->Day0": {
+    "n": 122,
+    "mean_delta": 0.4895743586081287,
+    "wilcoxon_p": 1.371819761289e-21
+   },
+   "Baseline->Day2": {
+    "n": 126,
+    "mean_delta": 0.3255321509358407,
+    "wilcoxon_p": 1.0048514946719261e-18
+   },
+   "Day2->Spring": {
+    "n": 113,
+    "mean_delta": -0.3543869243914203,
+    "wilcoxon_p": 3.7261494641264095e-17
+   }
+  }
+ },
+ "negative_control": {
+  "status": "RESOLVED (design B valid; design A supportive); earlier two metrics documented as invalid",
+  "class_structure_exists": {
+   "multiclass_macro_ovr_auroc": 0.835,
+   "bacterial_vs_viral_auroc": 0.976
+  },
+  "design_B_between_class_dimensionality": {
+   "tb_ordered": {
+    "n_classes": 4,
+    "discriminant1_share": 0.37503376805229593,
+    "spectrum": [
+     0.37503376805229593,
+     0.20192216815998537,
+     0.12576501760134762
+    ]
+   },
+   "gse6269_unordered": {
+    "n_classes": 5,
+    "discriminant1_share": 0.11729045312877202,
+    "spectrum": [
+     0.11729045312877202,
+     0.10527032489769285,
+     0.06764880970269377,
+     0.065645864521661
+    ]
+   },
+   "interpretation": "a larger discriminant-1 share means the class structure is closer to a single ordered axis",
+   "tb_disc1_over_disc2": 1.857,
+   "gse6269_disc1_over_disc2": 1.114
+  },
+  "design_A_privileged_ordering_tb": {
+   "biological_order_recovery": 0.5882215190571368,
+   "rank_of_biological_order": 4,
+   "n_orderings": 12,
+   "best": 0.7071982242211747,
+   "worst": 0.27365624025903657,
+   "interpretation": "if the biological order is at/near the top, the ordered axis is privileged (not arbitrary)"
+  },
+  "verdict": "A single ordered axis fits the TB stages (first-discriminant share 0.375, first/second 1.86) but not the unordered pathogen classes (share 0.117, first/second 1.11, a flat spectrum), even though the pathogen classes are strongly separable by a full classifier. The ordered-axis (soft-membership) framing is therefore specific to ordered biology. The TB biological order is among the better orderings (0.588, top third of 12) but not uniquely best, because control-vs-active dominates and the two middle stages are close."
+ },
+ "composition_audit_fixes": {
+  "counts": {
+   "discovery_samples": 764,
+   "discovery_subjects": 662,
+   "progression_samples": 743,
+   "progression_subjects": 535,
+   "progressor_samples": 178,
+   "progressor_subjects": 117,
+   "contact_samples": 565,
+   "contact_subjects": 418
+  },
+  "endpoints": {
+   "90": {
+    "prevalence": 0.030874785591766724,
+    "n_pos": 18,
+    "n_neg": 565,
+    "cells": {
+     "auroc": 0.6269419862340216,
+     "auprc": 0.06419039649629876,
+     "auroc_ci": [
+      0.46474086641308404,
+      0.7854506026602117
+     ],
+     "auprc_ci": [
+      0.029592095367940465,
+      0.14065587508602614
+     ]
+    },
+    "score": {
+     "auroc": 0.8564405113077679,
+     "auprc": 0.4971624001936136,
+     "auroc_ci": [
+      0.7194354547709794,
+      0.9665465455994489
+     ],
+     "auprc_ci": [
+      0.24963721894705512,
+      0.7258504216999194
+     ]
+    },
+    "both": {
+     "auroc": 0.8378564405113078,
+     "auprc": 0.4148223544904533,
+     "auroc_ci": [
+      0.6914999531131247,
+      0.9582383612504844
+     ],
+     "auprc_ci": [
+      0.1861564674307269,
+      0.6553585389912906
+     ]
+    },
+    "gain_both_minus_cells": 0.21091445427728617,
+    "gain_ci": [
+     0.10816115494182524,
+     0.32935908249119167
+    ]
+   },
+   "180": {
+    "prevalence": 0.09163987138263666,
+    "n_pos": 57,
+    "n_neg": 565,
+    "cells": {
+     "auroc": 0.6273249495419967,
+     "auprc": 0.15752945024748308,
+     "auroc_ci": [
+      0.5494812406648416,
+      0.7072319938770862
+     ],
+     "auprc_ci": [
+      0.10817024959207482,
+      0.24048150942529023
+     ]
+    },
+    "score": {
+     "auroc": 0.7104797391709361,
+     "auprc": 0.37751480623838846,
+     "auroc_ci": [
+      0.623249686949869,
+      0.7914060799753537
+     ],
+     "auprc_ci": [
+      0.2596494005585749,
+      0.5063547913058379
+     ]
+    },
+    "both": {
+     "auroc": 0.7031516845210372,
+     "auprc": 0.34470249158502664,
+     "auroc_ci": [
+      0.6186689482072246,
+      0.7837682299855545
+     ],
+     "auprc_ci": [
+      0.230977171999471,
+      0.4788070290340578
+     ]
+    },
+    "gain_both_minus_cells": 0.07582673497904047,
+    "gain_ci": [
+     0.0011838462367879147,
+     0.15688251776609372
+    ]
+   },
+   "360": {
+    "prevalence": 0.15671641791044777,
+    "n_pos": 105,
+    "n_neg": 565,
+    "cells": {
+     "auroc": 0.6198230088495575,
+     "auprc": 0.2467948929986968,
+     "auroc_ci": [
+      0.5550706946310394,
+      0.6863051668536853
+     ],
+     "auprc_ci": [
+      0.1867805831385571,
+      0.33857093170299174
+     ]
+    },
+    "score": {
+     "auroc": 0.7333839022334598,
+     "auprc": 0.4571306212731188,
+     "auroc_ci": [
+      0.6677131194828719,
+      0.7944018094682495
+     ],
+     "auprc_ci": [
+      0.3541580594555895,
+      0.5606171812260656
+     ]
+    },
+    "both": {
+     "auroc": 0.72598398651496,
+     "auprc": 0.4401781561230551,
+     "auroc_ci": [
+      0.6608596361848574,
+      0.7856091783813557
+     ],
+     "auprc_ci": [
+      0.341168326563383,
+      0.5429183630820886
+     ]
+    },
+    "gain_both_minus_cells": 0.10616097766540245,
+    "gain_ci": [
+     0.04171700333272674,
+     0.16668149103874916
+    ]
+   },
+   "full": {
+    "prevalence": 0.2395693135935397,
+    "n_pos": 178,
+    "n_neg": 565,
+    "cells": {
+     "auroc": 0.642975042259123,
+     "auprc": 0.3852826168449248,
+     "auroc_ci": [
+      0.5843126891968247,
+      0.6988869559996672
+     ],
+     "auprc_ci": [
+      0.3079866485715665,
+      0.47745240286639684
+     ]
+    },
+    "score": {
+     "auroc": 0.6738490603559708,
+     "auprc": 0.48343369488029697,
+     "auroc_ci": [
+      0.6117373313932448,
+      0.7302091961238998
+     ],
+     "auprc_ci": [
+      0.3927620720474873,
+      0.5698406760822473
+     ]
+    },
+    "both": {
+     "auroc": 0.6713632295913294,
+     "auprc": 0.46741077788110635,
+     "auroc_ci": [
+      0.6115594016845167,
+      0.7266315420986144
+     ],
+     "auprc_ci": [
+      0.378807467147967,
+      0.5562306104840307
+     ]
+    },
+    "gain_both_minus_cells": 0.028388187332206383,
+    "gain_ci": [
+     -0.02086308309332745,
+     0.07237353877798003
+    ]
+   }
+  },
+  "gene_neutrophil_correlation_distribution": {
+   "n_axis_genes": 150,
+   "abs_rho_neutro_quantiles": {
+    "0.1": 0.2811905650456622,
+    "0.25": 0.4712564356041313,
+    "0.5": 0.6399162594637022,
+    "0.75": 0.7277217839773766,
+    "0.9": 0.8025591940767866
+   },
+   "count_at_threshold": {
+    "0.2": 138,
+    "0.3": 131,
+    "0.4": 123,
+    "0.5": 109,
+    "0.6": 92
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "cohort": "GSE89403",
+ "role": "treatment monotonicity",
+ "n_axis_genes_present": 142,
+ "n_tb_samples": 746,
+ "spearman_score_vs_time": -0.50592498288525,
+ "mean_score_by_time": {
+  "DX": 1.9401316725230684,
+  "day_7": 1.595302110821127,
+  "week_4": 1.5907131107570525,
+  "week_24": 1.262195825422041
+ },
+ "paired_DX_to_wk24_drop_mean": 0.6552599384925327,
+ "paired_n": 87,
+ "wilcoxon_p": 1.329614434794206e-14
+}

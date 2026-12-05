@@ -1,0 +1,17 @@
+{
+ "cohort": "GSE157103",
+ "role": "cross-domain COVID severity",
+ "n_axis_genes_present": 147,
+ "n_samples": 126,
+ "mapping": "title-number->column, RPS4Y1 sex-validated",
+ "severity_encoding": "0 non-COVID,1 COVID non-ICU,2 COVID ICU no-vent,3 COVID ICU+vent",
+ "spearman_score_vs_severity": 0.19001391435056214,
+ "spearman_score_vs_sofa": 0.053483185591713625,
+ "spearman_score_vs_apacheii": 0.04173092790368643,
+ "mean_score_by_severity": {
+  "0": 1.3514035517755723,
+  "1": 1.7009634022550946,
+  "2": 1.552435472548308,
+  "3": 1.6254470943262453
+ }
+}

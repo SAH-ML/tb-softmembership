@@ -1,0 +1,32 @@
+{
+ "cohort": "GSE68310",
+ "role": "cross-domain influenza/respiratory time course",
+ "n_axis_genes_present": 135,
+ "n_samples": 880,
+ "mean_score_by_timepoint": {
+  "Baseline": 1.3146096524692459,
+  "Day0": 1.8071628148130834,
+  "Day2": 1.6419585932737921,
+  "Day4": 1.416366668982362,
+  "Day6": 1.3121227106527338,
+  "Day21": 1.3286001725751502,
+  "Spring": 1.29260991530498
+ },
+ "paired": {
+  "Baseline->Day0": {
+   "n": 122,
+   "mean_delta": 0.4895743586081287,
+   "wilcoxon_p": 1.371819761289e-21
+  },
+  "Baseline->Day2": {
+   "n": 126,
+   "mean_delta": 0.3255321509358407,
+   "wilcoxon_p": 1.0048514946719261e-18
+  },
+  "Day2->Spring": {
+   "n": 113,
+   "mean_delta": -0.3543869243914203,
+   "wilcoxon_p": 3.7261494641264095e-17
+  }
+ }
+}
