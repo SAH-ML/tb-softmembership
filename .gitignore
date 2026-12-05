@@ -1,0 +1,7 @@
+# large expression matrices and raw pulls
+data/master/*.parquet
+data/raw_pulls/
+data/processed/*.npy
+__pycache__/
+*.pyc
+.cache/
